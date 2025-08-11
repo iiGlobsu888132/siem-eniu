@@ -1,0 +1,20 @@
+{
+    "1404090254696255538": {
+        "default_role_id": 1404117669069717688,
+        "ticket_panel_channel_id": 1404200703760662643,
+        "ticket_category_id": 1404200664321753159,
+        "ticket_log_channel_id": 1404132172389941349,
+        "support_role_ids": [
+            1404115829745782907
+        ],
+        "ticket_panel_message_id": 1404251308768231485,
+        "ticket_counter": 5,
+        "shared_list": {
+            "items": [
+                "Przyk\u0142ad : <@852785611484168202> - DosAmigos123"
+            ],
+            "message_id": 1404259206344736900,
+            "channel_id": 1404251560342589520
+        }
+    }
+}
